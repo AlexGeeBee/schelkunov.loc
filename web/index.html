@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Новая статья</h2>
+    <div class="form_cont">
+        <form id="article_form" action="" method="post">
+            <input class="input_1" type="text" name="name" id="name" placeholder="Название статьи">
+            <input class="input_1" type="text" name="text" id="text" placeholder="Текст статьи">
+            <input type="file" name="img">
+            <input type="hidden" name="id" id="id">
+            <input class="input_1" type="submit" value="Создать">
+        </form>
+    </div>
+
+    <h2>Статьи</h2>
+    <ul class="articles"></ul>
+    </div>
+    <script src="script.js"></script>
+    
+</body>
+</html>
